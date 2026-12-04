@@ -1,0 +1,20 @@
+void myfunc1()
+begin
+    if (x) then
+        y = 7 + 7;
+end;
+
+void myfunc2()
+begin
+    while (z) do
+        p = 5 + 5;
+end;
+
+void main()
+begin
+    myfunc1();
+    myfunc2();
+end.
+
+if (x) then
+y = 1 + 1;

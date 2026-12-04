@@ -1,0 +1,16 @@
+# Sequential if:
+if (x) then
+    m = 3 + 3;
+if (y) then      # On-purpose error
+    m = 5 + 5;
+
+% this
+is
+a
+multi-line
+comment %
+
+# Nested while:
+while (a) do
+    while (b) do     # On-purpose error
+        z = 7 + 7;

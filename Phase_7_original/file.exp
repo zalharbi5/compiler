@@ -1,0 +1,27 @@
+void myfunc1()
+begin
+    if (x) then
+        y = 7 + 7;
+end;
+
+void myfunc2()
+begin
+    while (z) do
+        p = 5 + 5;
+end;
+
+%
+void main()
+begin
+    myfunc1();
+    myfunc2();
+end.
+
+NOTE: Because of the grammar implementation, specifically the right-recursion in "FuncDec",
+the above function can never be recognized as a "main" function.
+It will always be recognized as a "regular function", and when the lookahead reaches the token 'MAIN';
+it will produce an error -because it expects an ID-, and will never go beyond that token.
+Moreover, there's a compound statement (begin, end) right after main declaration,
+that compound statement will never meet the termination condition; because lookahead is stuck at 'MAIN' token;
+Resulting in an infinite-loop.
+%
